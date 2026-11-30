@@ -173,6 +173,21 @@ The system is covered by automated tests at every layer:
 
 ---
 
+## Words used in the app
+
+A few Hindi / Rajasthani words appear in the app and this README:
+
+| Word | Meaning |
+|---|---|
+| **Bahi-khata** | The traditional cloth-bound account book; here, the ledger |
+| **Udhaar** | Credit — money to be paid later |
+| **Galla** | The cash box; "today's galla" is cash received today |
+| **Jharokha** | An overhanging carved window, used in the app's emblem |
+| **Jaali** | Carved stone lattice, used as the faint background texture |
+| **Khamma Ghani** | A respectful Mewari greeting |
+
+---
+
 ## Project structure
 
 ```
